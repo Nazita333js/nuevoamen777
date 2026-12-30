@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECC CO | Tecnología e Innovación</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080b18;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #10152b;
+    border-bottom: 1px solid #282e50;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    color: #a78bfa;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.portada {
+    padding: 110px 8%;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #080b18 20%, #080b18bb),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.portada div {
+    max-width: 650px;
+}
+
+.etiqueta {
+    color: #a78bfa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.portada h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.portada h1 span {
+    color: #a78bfa;
+}
+
+.portada p {
+    color: #c1c5d8;
+    font-size: 18px;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 28px;
+    background: #8b5cf6;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.boton:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #9ca3af;
+    margin-bottom: 45px;
+}
+
+.informacion {
+    background: #11172d;
+    text-align: center;
+    border-radius: 18px;
+    max-width: 950px;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid #30365a;
+}
+
+.informacion p {
+    color: #c5c9d9;
+    font-size: 17px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.tarjeta {
+    background: #131a32;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #30365a;
+    transition: .3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px #8b5cf622;
+}
+
+.icono {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    color: #b69aff;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    color: #b8bfd2;
+    line-height: 1.7;
+}
+
+.seccion-color {
+    background: #11172d;
+}
+
+.lista {
+    max-width: 850px;
+    margin: auto;
+}
+
+.lista div {
+    padding: 20px;
+    margin: 14px 0;
+    background: #1a2240;
+    border-radius: 10px;
+    border-left: 4px solid #8b5cf6;
+}
+
+.lista p {
+    color: #c5c9d9;
+}
+
+.banner {
+    text-align: center;
+    background: linear-gradient(120deg, #44218a, #1264a0);
+    padding: 65px 20px;
+}
+
+.banner h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    max-width: 700px;
+    margin: auto;
+    color: #e0e7ff;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #050711;
+    color: #999fb7;
+    border-top: 1px solid #242944;
+}
+
+footer strong {
+    color: #a78bfa;
+    font-size: 22px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .portada {
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TECC CO.</div>
+
+    <nav>
+        <a href="#inicio">INICIO</a>
+        <a href="#nosotros">NOSOTROS</a>
+        <a href="#categorias">TECNOLOGÍAS</a>
+        <a href="#ventajas">VENTAJAS</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="portada" id="inicio">
+    <div>
+        <span class="etiqueta">INNOVACIÓN • CIENCIA • FUTURO</span>
+        <h1>Explora el futuro con <span>TECC CO</span></h1>
+
+        <p>
+            Un espacio dedicado a descubrir los avances tecnológicos,
+            aprender sobre innovación y conocer las herramientas que
+            están transformando nuestro mundo.
+        </p>
+
+        <a href="#nosotros" class="boton">CONOCER MÁS →</a>
+    </div>
+</section>
+
+<section id="nosotros">
+    <h2 class="titulo">¿Qué es TECC CO?</h2>
+    <p class="subtitulo">Conocimiento para un mundo digital.</p>
+
+    <div class="informacion">
+        <p>
+            TECC CO es una página informativa dedicada al mundo de la
+            tecnología. Aquí encontrarás información sobre dispositivos,
+            inteligencia artificial, robótica, internet y los avances
+            científicos que ayudan a mejorar nuestra sociedad.
+        </p>
+    </div>
+</section>
+
+<section id="categorias">
+    <h2 class="titulo">Universo tecnológico</h2>
+    <p class="subtitulo">Conoce algunas de las tecnologías más importantes.</p>
+
+    <div class="tarjetas">
+
+        <article class="tarjeta">
+            <div class="icono">🤖</div>
+            <h3>Inteligencia artificial</h3>
+            <p>
+                Tecnología que permite a los sistemas informáticos
+                realizar tareas como analizar datos, reconocer imágenes
+                y comprender el lenguaje.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">🌐</div>
+            <h3>Internet</h3>
+            <p>
+                Red mundial que conecta dispositivos y permite compartir
+                información, comunicarnos y acceder a servicios digitales.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">🦾</div>
+            <h3>Robótica</h3>
+            <p>
+                Rama tecnológica que desarrolla robots capaces de
+                realizar diferentes actividades en fábricas,
+                hospitales y otros espacios.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">📱</div>
+            <h3>Dispositivos inteligentes</h3>
+            <p>
+                Teléfonos, relojes y otros equipos que facilitan
+                la comunicación y las actividades cotidianas.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">🛰</div>
+            <h3>Tecnología espacial</h3>
+            <p>
+                Incluye satélites, telescopios y sistemas utilizados
+                para estudiar el espacio y nuestro planeta.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">🔬</div>
+            <h3>Innovación científica</h3>
+            <p>
+                Utiliza conocimientos científicos para desarrollar
+                nuevos productos, herramientas y soluciones.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<section class="seccion-color" id="ventajas">
+    <h2 class="titulo">Impacto de la tecnología</h2>
+    <p class="subtitulo">¿Cómo transforma nuestra vida?</p>
+
+    <div class="lista">
+
+        <div>
+            <h3>📚 Educación digital</h3>
+            <p>Facilita el acceso a libros, cursos y recursos educativos.</p>
+        </div>
+
+        <div>
+            <h3>🏥 Avances médicos</h3>
+            <p>Ayuda a desarrollar equipos y herramientas para cuidar la salud.</p>
+        </div>
+
+        <div>
+            <h3>🌍 Conexión mundial</h3>
+            <p>Permite comunicarnos y compartir conocimientos a distancia.</p>
+        </div>
+
+        <div>
+            <h3>⚙️ Automatización</h3>
+            <p>Permite que algunas máquinas realicen tareas repetitivas.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="titulo">Retos tecnológicos</h2>
+    <p class="subtitulo">La tecnología también requiere responsabilidad.</p>
+
+    <div class="tarjetas">
+     <article class="tarjeta">
+            <div class="icono">🔒</div>
+            <h3>Seguridad digital</h3>
+            <p>Debemos proteger nuestros datos y contraseñas en internet.</p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">♻️</div>
+            <h3>Medio ambiente</h3>
+            <p>Es importante reciclar los dispositivos electrónicos.</p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">⚖️</div>
+            <h3>Uso responsable</h3>
+            <p>Debemos utilizar la tecnología de manera equilibrada y consciente.</p>
+        </article>
+
+    </div>
+</section>
+
+<section class="banner">
+    <h2>El futuro comienza con la innovación.</h2>
+    <p>
+        La tecnología continúa evolucionando y nos ofrece nuevas
+        oportunidades para aprender, crear y transformar el mundo.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <strong>TECC CO.</strong>
+    <p>Explorando el mundo de la tecnología.</p>
+    <p>Proyecto educativo | 2026</p>
+    <p>© TECC CO - Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
